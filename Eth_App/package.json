@@ -1,0 +1,33 @@
+{
+  "name": "week-23",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsc -b && node dist/index.js",
+    "start": "nodemon src/index.ts"
+  },  
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/dotenv": "^6.1.1",
+    "@types/express": "^5.0.3",
+    "@types/mongoose": "^5.11.96",
+    "@types/pg": "^8.15.5",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "bip39": "^3.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "ethers5": "npm:ethers@^5.5.1",
+    "ethers6": "npm:ethers@^6.8.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.2",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3"
+  }
+}
